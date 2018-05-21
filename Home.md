@@ -5,7 +5,7 @@ LGGL stands for Low Graphics Game Library. It is a 2D game library using a compo
 **Sections**
 
 * [Making a simple game](https://github.com/XIOTeam/LGGL/wiki/Making-a-simple-game)
-  * [https://github.com/XIOTeam/LGGL/wiki/Using-components](Using components)
+  * [Using components](https://github.com/XIOTeam/LGGL/wiki/Using-components)
   * Event listeners (WIP both on LGGL and Wiki)
 * Making an advanced game
   * Scenes using Container
