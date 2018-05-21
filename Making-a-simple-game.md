@@ -31,6 +31,16 @@ public class TestGame extends SimpleGame {
 }
 ```
 
+_How it works ?_
+
+By calling new TestGame().start(), the SimpleGame class will launch the game and call it's init() method
+In the init() method we say the title will be "Hello LGGL!"
+it will have a size of 620x480px
+and the window will be resizable
+
+After, the SimpleGame class call update() 60 times a second.
+The update method asks if window is closed, and stop game if yes
+
 2. Test it!
 
 Result on Windows 10:
