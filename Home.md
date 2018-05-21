@@ -1,0 +1,12 @@
+## Welcome to the LGGL wiki!
+
+LGGL stands for Low Graphics Game Library. It is a 2D game library using a component-system, it is also very customizable because using Java2D
+
+**Sections**
+
+* Making your first game
+  * Using components
+  * Event listeners (WIP both on LGGL and Wiki)
+* Making an advanced game
+  * Scenes using Container
+  * Custom GameObjects
