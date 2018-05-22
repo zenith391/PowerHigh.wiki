@@ -46,3 +46,5 @@ The update method asks if window is closed, and stop game if yes
 Result on Windows 10:
 !["Hello LGGL!" window (on Windows 10)](https://gamexmc.000webhostapp.com/misc/HelloLGGL.png)
 
+
+[Using components >>](https://github.com/XIOTeam/LGGL/wiki/Using-components)
