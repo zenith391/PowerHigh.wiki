@@ -13,19 +13,19 @@ import org.lggl.graphics.Window;
 
 public class TestGame extends SimpleGame {
   public static void main(String[] args) {
-    new TestGame().start()
+    new TestGame().start();
   }
 
   public void update(Window win) {
     if (win.isClosed()) {
-      System.exit(0)
+      System.exit(0);
     }
   }
 
   public void init(Window win) {
-    win.setTitle("Hello LGGL!")
-    win.setSize(620, 480)
-    win.setResizable(true)
+    win.setTitle("Hello LGGL!");
+    win.setSize(620, 480);
+    win.setResizable(true);
   }
 
 }
