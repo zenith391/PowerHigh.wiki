@@ -48,4 +48,5 @@ Result on Windows 10:
 
 
 
-[Home <<](https://github.com/XIOTeam/LGGL/wiki)[Using components >>](https://github.com/XIOTeam/LGGL/wiki/Using-components)
+[Home <<](https://github.com/XIOTeam/LGGL/wiki)
+[Using components >>](https://github.com/XIOTeam/LGGL/wiki/Using-components)
