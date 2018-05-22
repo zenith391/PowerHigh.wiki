@@ -12,6 +12,7 @@ import org.lggl.game.SimpleGame;
 import org.lggl.graphics.Window;
 
 public class TestGame extends SimpleGame {
+
   public static void main(String[] args) {
     new TestGame().start();
   }
@@ -42,8 +43,8 @@ After, the SimpleGame class call update() 60 times a second.
 The update method asks if window is closed, and stop game if yes
 
 ### 3. Test it!
+_Result_  
 
-Result on Windows 10:
 !["Hello LGGL!" window (on Windows 10)](https://gamexmc.000webhostapp.com/misc/HelloLGGL.png)
 
 
