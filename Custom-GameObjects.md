@@ -28,7 +28,7 @@ You might want to make it draw an item, for example by using other Graphics meth
 if you want [more methods](https://docs.oracle.com/javase/9/docs/api/java/awt/Graphics2D.html), you can cast Graphics to Graphics2D as following:
 
 ```java
-Graphics2D g2d = (Graphics2D) g
+Graphics2D g2d = (Graphics2D) g;
 ```
 
 ### 2. An Item ?
