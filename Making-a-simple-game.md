@@ -1,10 +1,10 @@
 ## Making your first game
 
-1. Build project
+### 1. Build project
 
 **W.I.P**
 
-2. Make a new class
+### 2. Make a new class
 
 TestGame.java: (Note: win.show() is not required because it is called after init() method)
 ```java
@@ -41,7 +41,7 @@ and the window will be resizable
 After, the SimpleGame class call update() 60 times a second.
 The update method asks if window is closed, and stop game if yes
 
-2. Test it!
+### 3. Test it!
 
 Result on Windows 10:
 !["Hello LGGL!" window (on Windows 10)](https://gamexmc.000webhostapp.com/misc/HelloLGGL.png)
