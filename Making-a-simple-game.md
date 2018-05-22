@@ -48,5 +48,5 @@ Result on Windows 10:
 
 
 
-[<< Home](https://github.com/XIOTeam/LGGL/wiki)
+[<< Home |](https://github.com/XIOTeam/LGGL/wiki)
 [Using components >>](https://github.com/XIOTeam/LGGL/wiki/Using-components)
