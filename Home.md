@@ -13,3 +13,4 @@ LGGL stands for Low Graphics Game Library. It is a 2D game library using a compo
   * Viewport managers
 
 Note: LGGL has been compiled for being running on minimum Java 9
+[Making a simple game >>](https://github.com/XIOTeam/LGGL/wiki/Making-a-simple-game)
