@@ -31,3 +31,5 @@ _How it work ?_
 We create a new rectangle called "rect", at position 100, 100 and with a size of 100x100px
 then it is added to the window container.
 win.setViewport(...) is used to change what the users can view. We added this to not render invisible objects on screen.
+
+[<< Making a simple game](https://github.com/XIOTeam/LGGL/wiki/Making-a-simple-game)
