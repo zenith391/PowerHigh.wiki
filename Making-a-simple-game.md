@@ -47,4 +47,5 @@ Result on Windows 10:
 !["Hello LGGL!" window (on Windows 10)](https://gamexmc.000webhostapp.com/misc/HelloLGGL.png)
 
 
-[Using components >>](https://github.com/XIOTeam/LGGL/wiki/Using-components)
+
+[Home <<](https://github.com/XIOTeam/LGGL/wiki)[Using components >>](https://github.com/XIOTeam/LGGL/wiki/Using-components)
