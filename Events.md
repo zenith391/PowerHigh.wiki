@@ -23,4 +23,24 @@ And for Mouse:
 ```java
 import org.lggl.input.Mouse;
 
+if (Mouse.isPressed()) {
+    System.out.println("Mouse pressed ! :D");
+}
+```
+
+### Way 2: Inside a GameObject
+
+Inside a GameObject, there is a re-definable method called onEvent(String, Object...), this method is cleaner to get events for UI components, but is still preferred to use Way 1 only for a player controller. Because for this way, it use a (can be disabled) focus system.
+
+Here is for example a method that print in console "Hello you pressed me at {X}, {Y}" when pressed
+
+```java
+
+public void onEvent(String type, Object... args) {
+    if (type.equals("mousePressed")) {
+        int x = (int) args[0];
+        int y = (int) args[1];
+        System.out.println("Hello you pressed me at " + x + ", " + y);
+    }
+}
 ```
