@@ -44,3 +44,5 @@ public void onEvent(String type, Object... args) {
     }
 }
 ```
+
+[<< Using components](https://github.com/zenith391/LGGL/wiki/Using-components)
