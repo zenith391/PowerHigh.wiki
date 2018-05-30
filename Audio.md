@@ -31,3 +31,8 @@ So, here Audio in action:
 AISSound sound = new AISSound(new File("path/to/sound"));
 audio.playSound(sound);
 ```
+
+Audio Technical List:
+
+- Audio is using by default a 91000 Hz sample rate
+- It uses by default 16-bit sample depth
