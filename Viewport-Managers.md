@@ -13,6 +13,6 @@ Here is how to put a viewport manager:
 First you need to know it is inside SimpleGame init method
 Then, just do
 ```java
-win.setViewport(new SizedViewport(620, 480));
+win.setViewportManager(new SizedViewport(620, 480));
 ```
 And you now have a centering viewport !
