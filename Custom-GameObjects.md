@@ -33,4 +33,17 @@ Graphics2D g2d = (Graphics2D) g;
 
 ### 2. An Item ?
 
-**_WIP_**
+First, to show an image, your item must extends the "Sprite" class
+
+```java
+public class Item extends Sprite {
+    public Item() {
+        try {
+            super(TextureLoader.getTexture(new File("sword.png")));
+            setWidth(64);
+            setHeight(64);
+        } catch (Exception e) {
+            super();
+        }
+    }
+}
