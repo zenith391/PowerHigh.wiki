@@ -13,7 +13,7 @@ After you did that, put in init() method the code for just displaying a text:
 ```java
 //import java.awt.Color;
 fpsCounter.setColor(Color.WHITE);
-fpsCounter.setText("FPS: " + " ???");
+fpsCounter.setText("FPS: ???");
 fpsCounter.setX(5);
 fpsCounter.setY(15);
 win.add(fpsCounter);
