@@ -10,9 +10,10 @@ LGGL stands for Low Graphics Game Library. It is a 2D game library using a compo
   * [Make a FPS counter](https://github.com/zenith391/LGGL/wiki/Show-FPS-Counter)
 * Making an advanced game
   * Scenes using Container
+  * [Creating a LGGL Button](https://github.com/zenith391/LGGL/wiki/Button)
   * [Disabling LGGL Debugs](https://github.com/zenith391/LGGL/wiki/Disabling-LGGL-Debugs)
   * [Custom GameObjects](https://github.com/XIOTeam/LGGL/wiki/Custom-GameObjects)
-  * [Viewport managers](https://github.com/zenith391/LGGL/wiki/Viewport-Managers)
+  * [Viewport Managers](https://github.com/zenith391/LGGL/wiki/Viewport-Managers)
   * [Audio](https://github.com/zenith391/LGGL/wiki/Audio)
 
 #### Note: LGGL has been compiled for being running on minimum Java 9
