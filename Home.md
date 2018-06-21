@@ -3,16 +3,13 @@
 LGGL stands for Low Graphics Game Library. It is a 2D game library using a component-system, it is also very customizable because using Java2D
 
 **Sections**
-
 * [Making a simple game](https://github.com/XIOTeam/LGGL/wiki/Making-a-simple-game)
   * [Using components](https://github.com/XIOTeam/LGGL/wiki/Using-components)
   * [Events (Keyboard, mouse, etc.)](https://github.com/zenith391/LGGL/wiki/Events)
-
 * Misc
   * [Creating a LGGL Button](https://github.com/zenith391/LGGL/wiki/Button)
   * [Disabling LGGL Debugs](https://github.com/zenith391/LGGL/wiki/Disabling-LGGL-Debugs)
   * [Make a FPS counter](https://github.com/zenith391/LGGL/wiki/Show-FPS-Counter)
-
 * Making an advanced game
   * Scenes using Container
   * Making Multiplayer
