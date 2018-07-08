@@ -44,5 +44,19 @@ public void onEvent(String type, Object... args) {
     }
 }
 ```
+    
+Here is a list of events:
+    
+**Mouse:**
+- mousePressed  (int: x, int: y, int: button)
+- mouseReleased (int: x, int: y, int: button)
+- mouseClicked  (int: x, int: y, int: button)
+- mouseDragged  (int: x, int: y, int: button)
+- mouseMoved    (int: x, int: y)
+    
+**Keyboard:**
+- keyPressed    (char: keyChar, int: keyCode)
+- keyReleased   (char: keyChar, int: keyCode)
+- keyTyped      (char: keyChar, int: keyCode)
 
 [<< Using components](https://github.com/zenith391/LGGL/wiki/Using-components)
