@@ -20,14 +20,11 @@ hello.setColor(COLOR.Green); // Setting a COLOR to OUR button
 hello.setX(100);
 hello.setY(100);
 
-//Adding a ACTION when the button is clicked
+//Adding a ACTION when the button is clicked (it is using lambda expressions)
 
-playButton.addAction(new Runnable() {
-
-   @Override
-   public void run() {	
+hello.addAction(() -> {
       System.out.println("Hello! I am a BUTTON! (With ACTION)"); // Of course you can ADVANCE the code	
-   }			
-});
+   }
+);
 ```
 **IMPORTANT:** If you don't see your button, then you need to **SEE** that tutorial: [Using Components](https://github.com/zenith391/LGGL/wiki/Using-components)
