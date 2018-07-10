@@ -21,7 +21,7 @@ public boolean hasNextSample() {
 ```
 
 Of course, there is implementations of Sound class for reading files.
-Here for the example we will use AISSound (it is not suited for production)
+Here for the example we will use AISSound (only reads WAV, AIFF(-C), SND, and some less known format maintenaid by Sun Microsystems [now it is by Oracle])
 This class is very good for some debugs/examples. Because it just asks a file and get the samples from it.
 But it only support .wav, and since designed for debug, it is not optimized.
 
@@ -32,7 +32,4 @@ AISSound sound = new AISSound(new File("path/to/sound"));
 audio.playSound(sound);
 ```
 
-Audio Technical List:
-
-- Audio is using by default a 91000 Hz sample rate
-- It uses by default 16-bit sample depth
+There is of course Musics, which load on-the-fly the music file. Current decoder supported is WAV, AIFF-C, AIFF, SND, and some less known formats. That's why currently, the only decoder is named WavMusic. To play a music, you just need to change `audio.playSound(sound)` to `audio.playMusic(music)`
