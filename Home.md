@@ -1,4 +1,4 @@
-## Welcome to the PixEngine wiki!
+## Welcome to the PowerHigh wiki!
 
 **Sections**
 * [Making a simple game](https://github.com/XIOTeam/LGGL/wiki/Making-a-simple-game)
