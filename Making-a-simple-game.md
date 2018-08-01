@@ -18,9 +18,11 @@ public class TestGame extends SimpleGame {
   }
 
   public void update(Window win, double delta) {
-      if (win.isClosed()) {
-        System.exit(0);
-      }
+      
+  }
+
+  public void exit() {
+    System.exit(0);
   }
 
   public void init(Window win) {
