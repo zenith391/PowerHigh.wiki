@@ -12,14 +12,9 @@ import java.awt.Color;
 
 At the end of init()
 ```java
+win.setViewportManager(new SizedViewport(500, 400));
 Rectangle rect = new Rectangle(100, 100, 100, 100, Color.YELLOW);
 win.add(rect);
-```
-
-And we need something new in the update() method to show the rectangle:
-
-```java
-win.setViewport(0, 0, win.getWidth(), win.getHeight());
 ```
 
 Here is the result:
@@ -30,7 +25,7 @@ _How it work ?_
 
 We create a new rectangle called "rect", at position 100, 100 and with a size of 100x100px
 then it is added to the window container.
-win.setViewport(...) is used to change what the users can view. We added this to not render invisible objects on screen.
+win.setViewportManager(...) is used the object that manage what the users view. It got added to not render out-of-screen objects in nothing. And to have a game with same field of view for everyone.
 
 ## Adding a `Sprite`
 
