@@ -1,5 +1,7 @@
 ## Making your first game
 
+## ***/!\ Warning! The wiki page is currently only for 0.9.6 or less. New examples in building.***
+
 ### 1. Build project
 
 **W.I.P**
