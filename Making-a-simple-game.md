@@ -31,7 +31,7 @@ public class TestGame extends SimpleGame {
   }
 
   public void init(Interface win) {
-      win.setTitle("Hello LGGL!");
+      win.setTitle("Hello LGGL!"); //Will be added soon
       win.setSize(620, 480);
       win.setResizable(true);
   }
