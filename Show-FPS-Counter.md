@@ -1,8 +1,8 @@
 ## FPS Counter
 
-Here is the mini-tutorial for adding a simple fps counter in LGGL
+Here is the mini-tutorial for adding a simple fps counter in PowerHigh
 
-You need to define a fpsCounter variable inside the class
+You need to define a fpsCounter variable inside the class (Don't forget to import it!)
 
 ```java
 Text fpsCounter = new Text();
