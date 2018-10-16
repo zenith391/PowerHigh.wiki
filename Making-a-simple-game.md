@@ -17,7 +17,7 @@ public class TestGame extends SimpleGame {
   }
 
   public ImplementationSettings getImplementationSettings() {
-      return null;
+      return new ImplementationSettings(ImplementationSettings.Interface.SWING, ImplementationSettings.Audio.AWT);
   }
 
   public void update(Interface win, double delta) {
