@@ -1,6 +1,6 @@
 ## Making your first game
 
-***/!\ Warning! This page was reconstucted by ImTallone! This means the page is for latest version of PowerHigh***
+***/!\ Warning! This page is only valid for versions after or equals to 0.9.7.1***
 
 ### 1. Build project
 
@@ -21,17 +21,15 @@ public class TestGame extends SimpleGame {
   }
 
   public void update(Interface win, double delta) {
-    if (win.isCloseRequested()) {
-      exit();
-    }
+    
   }
 
-  public void exit() {
+  public void exit(Interface win) {
     System.exit(0);
   }
 
   public void init(Interface win) {
-      win.setTitle("Hello LGGL!"); //Will be added soon
+      win.setTitle("Hello LGGL!");
       win.setSize(620, 480);
       win.setResizable(true);
   }
@@ -48,6 +46,20 @@ and the window will be resizable
 
 After, the SimpleGame class call update() 60 times a second.
 The update method asks if window is closed, and stop game if yes
+
+ImplementationSettings says to what technology the game should use.
+Each platforms is compatible with a set of technologies, here is the list
+```
++-------+-----------+-------------------------------------------------+
+| Platform |   Audio   |  Implementation                              |
+|         |            |                                              |
+|   PC    | AWT        |    SWING   (AWT can be used with OPENGL)     |
+|         | OPENAL     |    OPENGL  (OpenAL can be used with SWING)   |
+|         |            |                                              |
+| Android | ANDROID    |    ANDROID                                   |
+|         | OPENAL     |                                              |
+|+--------+-----------+-----------------------------------------------+
+```
 
 ### 3. Test it!
 _Result_  
