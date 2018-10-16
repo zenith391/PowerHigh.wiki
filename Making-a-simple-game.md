@@ -7,8 +7,8 @@
 ### 2. Make a new class
 
 ```java
-import org.lggl.game.SimpleGame;
-import org.lggl.graphics.Window;
+import org.powerhigh.game.SimpleGame;
+import org.powerhigh.graphics.Interface;
 
 public class TestGame extends SimpleGame {
 
