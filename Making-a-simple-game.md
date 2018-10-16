@@ -1,14 +1,11 @@
 ## Making your first game
 
-***/!\ Warning! The wiki page is currently only for 0.9.6 or less. New examples in building.***
+***/!\ Warning! This page was reconstucted by ImTallone! This means the page is for latest version of PowerHigh***
 
 ### 1. Build project
 
-**W.I.P**
-
 ### 2. Make a new class
 
-TestGame.java: (Note: win.show() is not required because it is called after init() method)
 ```java
 import org.lggl.game.SimpleGame;
 import org.lggl.graphics.Window;
@@ -19,15 +16,21 @@ public class TestGame extends SimpleGame {
       new TestGame().start();
   }
 
-  public void update(Window win, double delta) {
-      
+  public ImplementationSettings getImplementationSettings() {
+      return null;
+  }
+
+  public void update(Interface win, double delta) {
+    if (win.isCloseRequested()) {
+      exit();
+    }
   }
 
   public void exit() {
     System.exit(0);
   }
 
-  public void init(Window win) {
+  public void init(Interface win) {
       win.setTitle("Hello LGGL!");
       win.setSize(620, 480);
       win.setResizable(true);
