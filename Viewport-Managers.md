@@ -8,7 +8,6 @@ Here are the (planned) ViewportManagers:
 * `SizedViewport`: Center the viewport (size given in arguments)
 * (Planned) `EditableViewport`: Allow the viewport to be edited (either via functions or args)
 * (Planned) `StretchViewport`: Will stretch the viewport to fill the window (with some restrictions)
-* (Planned) `RatioViewport`: ....
 * ... more coming soon ...
 
 Here is how to put a viewport manager:
