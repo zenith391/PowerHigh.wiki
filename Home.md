@@ -5,7 +5,7 @@
   * [Using components](https://github.com/XIOTeam/LGGL/wiki/Using-components)
   * [Events (Keyboard, mouse, etc.)](https://github.com/zenith391/LGGL/wiki/Events)
 * Misc
-  * [Creating a PowerHigh Button](https://github.com/zenith391/LGGL/wiki/Button)
+  * [Creating a simple button](https://github.com/zenith391/LGGL/wiki/Button)
   * [Disabling PowerHigh Debugs](https://github.com/zenith391/LGGL/wiki/Disabling-LGGL-Debugs)
   * [Make a FPS counter](https://github.com/zenith391/LGGL/wiki/Show-FPS-Counter)
 * Making an advanced game
