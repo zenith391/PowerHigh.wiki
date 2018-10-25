@@ -6,8 +6,8 @@ Let's add a rectangle to our test game:
 
 New Imports:
 ```java
-import org.lggl.graphics.objects.Rectangle;
-import java.awt.Color;
+import org.powerhigh.objects.Rectangle;
+import org.powerhigh.utils.Color;
 ```
 
 At the end of init()
