@@ -51,13 +51,13 @@ ImplementationSettings says to what technology the game should use.
 Each platforms is compatible with a set of technologies, here is the list
 ```
 +-------+-----------+-------------------------------------------------+
-| Platform |   Audio   |  Implementation                              |
-|         |            |                                              |
-|   PC    | AWT        |    SWING   (AWT can be used with OPENGL)     |
-|         | OPENAL     |    OPENGL  (OpenAL can be used with SWING)   |
-|         |            |                                              |
-| Android | ANDROID    |    ANDROID                                   |
-|         | OPENAL     |                                              |
+| Platform |   Audio   |                Interface                     |
+|          |           |                                              |
+|   PC     | AWT       |    SWING   (AWT can be used with OPENGL)     |
+|          | OPENAL    |    OPENGL  (OpenAL can be used with SWING)   |
+|          |           |                                              |
+| Android  | ANDROID   |    ANDROID                                   |
+|          | OPENAL    |                                              |
 |+--------+-----------+-----------------------------------------------+
 ```
 
