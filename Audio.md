@@ -35,7 +35,7 @@ audio.playSound(sound);
 audio.playFromSource(sound) // Possible since WavSound extends Sound that extends AudioSource.
 ```
 
-There is of course Musics, which load on-the-fly the music file. Current decoder supported is WAV, AIFF-C, AIFF, SND, and some less known formats. That's why currently, the only decoder is named WavMusic. To play a music, you just need to change `audio.playSound(sound)` to `audio.playMusic(music)`.
+There is of course Musics, which load on-the-fly the music file. Current decoder supported is WAV, AIFF-C, AIFF, SND, and some less known formats. That's why currently, the only decoder is named WavMusic. To play a music, you just need to change `audio.playSound(sound)` to `audio.playMusic(music)`, or `audio.playFromSource(source)` which accept both entries.
 
 The master volume can be set using audio.setMasterVolume(volume), the value is a float. It is used to control the
 mutliplier of sound/music volume. Example: 1.0f means volume is normal, 0 is mute, and 2 means 2x time higher volume than specified by sound/music
