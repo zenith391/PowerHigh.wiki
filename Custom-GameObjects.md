@@ -43,5 +43,5 @@ public class Item extends Sprite {
         }
     }
 }
-
+```
 The Sprite class will do the rest, it will render the texture, Sprite constructor can also be used with Animations.
