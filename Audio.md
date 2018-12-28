@@ -2,12 +2,14 @@
   
 **IMPORTANT:**  Audio in PowerHigh is currently beta. It can changes at any version! Although only slightly  
   
+## Preparations
 Audio in PowerHigh can be used via SimpleGame field "audio".
 **If you're not using SimpleGame, it is usable via**:
 ```java
 static Audio audio = new Audio();
 ```
 
+## How it works
 The Audio class uses samples defined by AudioSource class and their childrens.
 Theses samples are defined as following:
 ```java
@@ -41,6 +43,7 @@ Or you can do:
 audio.playFromSource(sound) // Possible since WavSound extends Sound that extends AudioSource.
 ```
 
+## Others
 There is of course Musics, which load on-the-fly the music file. Current decoder supported is WAV, AIFF-C, AIFF, SND, and some less known formats. That's why currently, the only decoder is named WavMusic. To play a music, you just need to change `audio.playSound(sound)` to `audio.playMusic(music)`, or `audio.playFromSource(source)` which accept both entries.
 
 The master volume can be set using audio.setMasterVolume(volume), the value is a float. It is used to control the
