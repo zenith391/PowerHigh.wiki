@@ -3,7 +3,7 @@
 **IMPORTANT:**  Audio in PowerHigh is currently beta. It can changes at any version! Although only slightly  
   
 Audio in PowerHigh can be used via SimpleGame field "audio".
-If you're not using SimpleGame, it is usable via:
+**If you're not using SimpleGame, it is usable via**:
 ```java
 static Audio audio = new Audio();
 ```
@@ -26,12 +26,18 @@ Here for the example we will use WavSound from the Swing module (only reads WAV,
 This class is very good for some debugs/examples. Because it just asks a file and get the samples from it.
 But it only support the formats below, and since designed for debug, it is not optimized.
 
-So, here Audio in action:
+## Playing Audio
+**So, here Audio in action**:
 
 ```java
 WavSound sound = new WavSound(new File("path/to/sound"));
+```
+to play sound, add:
+```java
 audio.playSound(sound);
-// or
+```
+Or you can do:
+```java
 audio.playFromSource(sound) // Possible since WavSound extends Sound that extends AudioSource.
 ```
 
