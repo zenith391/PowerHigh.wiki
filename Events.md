@@ -11,17 +11,18 @@ The Keyboard class, with it's isKeyDown() method (isKeyPressed() is deprecated)
 Here is an example inside update() for keyboard:
 
 ```java
-import org.lggl.input.Keyboard;
+import org.powerhigh.input.AbstractKeyboard;
+import org.powerhigh.input.KeyCodes;
 
-Keyboard k = win.getKeyboard();
-if (k.isKeyDown(Keyboard.KEY_G)) {
+Keyboard k = win.getInput().getKeyboard();
+if (k.isKeyDown(KeyCodes.KEY_G)) {
     System.out.println("Pressed G !");
 }
 ```
   
 And for Mouse:
 ```java
-import org.lggl.input.Mouse;
+import org.powerhigh.input.Mouse;
 
 if (Mouse.isPressed()) {
     System.out.println("Mouse pressed ! :D");
