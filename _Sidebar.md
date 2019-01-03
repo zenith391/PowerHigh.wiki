@@ -6,6 +6,7 @@
 * Misc
   * [Disable debug at launch](https://github.com/zenith391/LGGL/wiki/Disabling-LGGL-Debugs)
   * [Create frames counter](https://github.com/zenith391/LGGL/wiki/Show-FPS-Counter)
+  * [Content Packages](https://github.com/MunirkSoft/PowerHigh/wiki/Content-PAcKages)
 * Making an advanced game
   * Containers
   * [Multiplayer (WIP)](https://github.com/MunirkSoft/PowerHigh/wiki/Multiplayer)
