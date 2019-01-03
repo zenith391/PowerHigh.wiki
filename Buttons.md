@@ -28,4 +28,6 @@ hello.addAction(() -> {
 win.add(hello);
 ```
 If you don't see your button, you might have skipped something and you need to take a look at the following tutorial: [Using Components](https://github.com/MunirkSoft/PowerHigh/wiki/Using-components)
+
+  
 [<< Events |](https://github.com/MunirkSoft/PowerHigh/wiki/Events)[ Multiplayer >>](https://github.com/MunirkSoft/PowerHigh/wiki/Multiplayer)
