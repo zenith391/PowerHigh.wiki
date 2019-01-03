@@ -4,7 +4,7 @@
   * [Inputs (+ events)](https://github.com/zenith391/LGGL/wiki/Events)
   * [Making a button](https://github.com/zenith391/LGGL/wiki/Button)
 * Misc
-  * [Disable debug at launch](https://github.com/zenith391/LGGL/wiki/Disabling-LGGL-Debugs)
+  * [Disable debug at launch](https://github.com/MunirkSoft/PowerHigh/wiki/Disabling-PowerHigh-Debugs)
   * [Create frames counter](https://github.com/zenith391/LGGL/wiki/Show-FPS-Counter)
   * [Content Packages](https://github.com/MunirkSoft/PowerHigh/wiki/Content-PAcKages)
 * Making an advanced game
