@@ -48,4 +48,4 @@ If you did all correctly you should get (Note: the result again uses SizedViewpo
 ![Result on Windows10](https://gamexmc.000webhostapp.com/misc/Example1.PNG)
   
 [<< Making a simple game | ](https://github.com/XIOTeam/LGGL/wiki/Making-a-simple-game)
-[Events (Keyboard, mouse, etc.) >>](https://github.com/zenith391/LGGL/wiki/Events)
+[Inputs (+ events) >>](https://github.com/zenith391/LGGL/wiki/Events)
