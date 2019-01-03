@@ -29,7 +29,7 @@ You might want to make it draw an item, for example by using other Graphics meth
 
 ### 2. An Item ?
 
-First, to show an image, your item must extends the "Sprite" class
+First, to show an image, your item can extends the "Sprite" class for having the job easier
 
 ```java
 public class Item extends Sprite {
@@ -45,3 +45,5 @@ public class Item extends Sprite {
 }
 ```
 The Sprite class will do the rest, it will render the texture, Sprite constructor can also be used with Animations.
+
+You can also directly draw the image and setup the variables by using Drawer methods.
