@@ -1,4 +1,4 @@
-### GameObject Example #1: Creating buttons
+### Mini Tutorial: Buttons
 Here is an example about creating buttons, which are based on GameObject. The method only slightly changes between
 thoses objects.
 First you need to add a code before the main() method:
@@ -6,7 +6,7 @@ First you need to add a code before the main() method:
 ```java
 Button hello = new Button("MyButtonText");
 ```
-After you did that you need to import: org.lggl.graphics.objects.Button;
+After you did that you need to import: org.powerhigh.objects.Button;
 
 Add in the init() method:
 ```java
