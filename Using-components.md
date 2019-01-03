@@ -31,7 +31,7 @@ win.setViewportManager(...) is used the object that manage what the users view. 
 
 First of all, you should have a texture:
 ```java
-Texture tex = TextureLoader.getTexture(new File("MyImage.png"));
+Texture tex = TextureLoader.getTexture("MyImage.png");
 ```
 The image must be placed at project root (not "src"),example on eclipse below  
 ![Eclipse Example](https://gamexmc.000webhostapp.com/misc/Example2.PNG)  
@@ -39,7 +39,7 @@ And just make a new Sprite with the Texture as argument.
 Example:
 
 ```java
-Texture tex = TextureLoader.getTexture(new File("MyImage.png"));
+Texture tex = TextureLoader.getTexture("MyImage.png");
 Sprite sprite = new Sprite(tex);
 ```
 And of course, don't forget the win.add
