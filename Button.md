@@ -27,4 +27,4 @@ hello.addAction(() -> {
 
 win.add(hello);
 ```
-**IMPORTANT:** If you don't see your button, then you need to take a look at that tutorial: [Using Components](https://github.com/zenith391/LGGL/wiki/Using-components)
+**IMPORTANT:** If you don't see your button, then you need to take a look at that tutorial: [Using Components](https://github.com/MunirkSoft/PowerHigh/wiki/Using-components)
