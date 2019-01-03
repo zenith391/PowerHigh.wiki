@@ -54,7 +54,7 @@ Each platforms is compatible with a set of technologies, here is the list
 
 | Platform | Audio            | Interface      |
 |:---------|:----------------:|---------------:|
-| PC       | AWT / OpenAL     | SWING / OPENGL |
+| PC       | AWT / OpenAL     | SWING / JAVAFX / OPENGL |
 | Android  | ANDROID / OpenAL | ANDROID        |
 
 ### 3. Test it!
