@@ -6,7 +6,8 @@ Viewport managers are used to stretch/center/etc., with them, calling `win.setVi
 Here are the (planned) ViewportManagers:
 
 * `SizedViewport`: Center the viewport (size given in arguments)
-* (Planned) `EditableViewport`: Allow the viewport to be edited (either via functions or args)
+* `EditableViewport`: Allow the viewport to be edited (either via functions or args)
+* `RatioViewport`: Calculate the size depending on window size and the given ratio (like 16:9 or 4:3)
 * (Planned) `StretchViewport`: Will stretch the viewport to fill the window (with some restrictions)
 * ... more coming soon ...
 
