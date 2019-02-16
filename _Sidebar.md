@@ -2,7 +2,7 @@
 * [Making a simple game](https://github.com/XIOTeam/LGGL/wiki/Making-a-simple-game)
   * [Using components](https://github.com/XIOTeam/LGGL/wiki/Using-components)
   * [Inputs (+ events)](https://github.com/zenith391/LGGL/wiki/Events)
-  * [Making a button](https://github.com/zenith391/LGGL/wiki/Button)
+  * [Making a button](https://github.com/zenith391/LGGL/wiki/Buttons)
 * Misc
   * [Disable debug at launch](https://github.com/MunirkSoft/PowerHigh/wiki/Disabling-PowerHigh-Debugs)
   * [Create frames counter](https://github.com/zenith391/LGGL/wiki/Show-FPS-Counter)
