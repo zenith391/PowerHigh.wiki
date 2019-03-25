@@ -18,9 +18,9 @@ import org.powerhigh.utils.Color;
 public class TestObject extends GameObject {
 
   @Override
-  public void paint(Drawer d, Interface source) {
-    d.setColor(Color.RED);
-    d.fillOval(x, y, width, height);
+  public void paint(Drawer drawer, Interface source) {
+    drawer.setColor(Color.RED);
+    drawer.fillOval(x, y, width, height);
   }
 
 }
