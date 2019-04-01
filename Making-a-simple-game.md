@@ -29,7 +29,7 @@ public class TestGame extends SimpleGame {
   }
 
   public void init(Interface win) {
-      win.setTitle("Hello LGGL!");
+      win.setTitle("Hello PowerHigh!");
       win.setSize(640, 480);
       win.setResizable(true);
   }
@@ -40,7 +40,7 @@ public class TestGame extends SimpleGame {
 _How it works ?_
 
 By calling new TestGame().start(), the SimpleGame class will launch the game and call it's init() method
-In the init() method we say the title will be "Hello LGGL!"
+In the init() method we say the title will be "Hello PowerHigh!"
 it will have a size of 640x480px
 and the window will be resizable
 
