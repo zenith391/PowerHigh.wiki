@@ -14,7 +14,7 @@ Here is an example inside update() for keyboard:
 import org.powerhigh.input.AbstractKeyboard;
 import org.powerhigh.input.KeyCodes;
 
-Keyboard k = win.getInput().getKeyboard();
+AbstractKeyboard k = win.getInput().getKeyboard();
 if (k.isKeyDown(KeyCodes.KEY_G)) {
     System.out.println("Pressed G !");
 }
