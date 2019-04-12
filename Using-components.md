@@ -42,7 +42,7 @@ Example:
 Texture tex = TextureLoader.getTexture("MyImage.png");
 Sprite sprite = new Sprite(tex);
 ```
-And of course, don't forget the ```java win.add```!
+And of course, don't forget the ```win.add```!
 
 If you did all correctly you should get (Note: the result again uses SizedViewport, you can find more details here: [Viewport Managers](https://github.com/DigitalSnakeSoftware/PowerHigh/wiki/Viewport-Managers))  
 ![Result on Windows10](https://gamexmc.000webhostapp.com/misc/Example1.PNG)
