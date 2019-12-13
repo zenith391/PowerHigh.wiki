@@ -1,4 +1,4 @@
-### PowerHigh Debugs
+**ONLY FOR < 0.9.7, no debug is printed on the renderer after**
 
 Well how you can see, you can disable the PowerHigh Debugs using:
 
