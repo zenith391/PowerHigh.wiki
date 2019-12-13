@@ -1,5 +1,3 @@
-**ONLY FOR < 0.9.7, no debug is printed on the renderer after**
-
 Well how you can see, you can disable the PowerHigh Debugs using:
 
 **IMPORTANT:** You must add that code in the main() method, before: new TestGame().start();
@@ -7,6 +5,7 @@ Well how you can see, you can disable the PowerHigh Debugs using:
 SimpleGame.enableLaunchDebug = false;
 ```
 
+**ONLY FOR < 0.9.7, no debug is printed on the renderer after**
 If you would like to disable Lightning (renderer) debugs, in the init() method, do the following:
 ```java
 ((Lightning) win.getRenderer()).turnOffDebug();
