@@ -7,10 +7,10 @@
 ### 2. Make a new class
 
 ```java
-import org.powerhigh.game.SimpleGame;
+import org.powerhigh.game.AbstractGame;
 import org.powerhigh.graphics.Interface;
 
-public class TestGame extends SimpleGame {
+public class TestGame extends AbstractGame {
 
   public static void main(String[] args) {
       new TestGame().start();
