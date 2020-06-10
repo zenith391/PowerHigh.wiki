@@ -64,5 +64,5 @@ _Result_
 
 
 
-[<< Home |](https://github.com/XIOTeam/LGGL/wiki)
-[Using components >>](https://github.com/XIOTeam/LGGL/wiki/Using-components)
+[<< Home |](https://github.com/zenith391/PowerHigh/wiki/)
+[Using Game Objects >>](https://github.com/zenith391/PowerHigh/wiki/Using-Game-Objects)
