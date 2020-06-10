@@ -1,6 +1,6 @@
 * [Home](https://github.com/MunirkSoft/PowerHigh/wiki)
 * [Making a simple game](https://github.com/XIOTeam/LGGL/wiki/Making-a-simple-game)
-  * [Using components](https://github.com/XIOTeam/LGGL/wiki/Using-components)
+  * [Using Game Objects](https://github.com/zenith391/PowerHigh/wiki/Using-Game-Objects)
   * [Inputs (+ events)](https://github.com/zenith391/LGGL/wiki/Events)
   * [Making a button](https://github.com/zenith391/LGGL/wiki/Buttons)
 * Misc
