@@ -60,4 +60,4 @@ Here is a list of events:
 - keyReleased   (char: keyChar, int: keyCode)
 - keyTyped      (char: keyChar, int: keyCode)
 
-[<< Using components |](https://github.com/zenith391/LGGL/wiki/Using-components) [ Buttons >>](https://github.com/MunirkSoft/PowerHigh/wiki/Buttons)
+[<< Using Game Objects |](https://github.com/zenith391/PowerHigh/wiki/Using-Game-Objects) [ Buttons >>](https://github.com/zenith391/PowerHigh/wiki/Buttons)
