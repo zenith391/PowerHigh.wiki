@@ -1,4 +1,4 @@
-## Using components (GameObject)
+## Using Game Objects
 
 GameObject is the vital class of a game, it represent an entity (monster, player), an image, an intro, a video, etc. and much more
 
